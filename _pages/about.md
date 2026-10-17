@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+# subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
 
 profile:
   align: right
@@ -21,11 +21,13 @@ announcements:
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
   limit: 5 # leave blank to include all the news in the `_news` folder
 
-latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
 ---
+
+Hej! I'm an MSc. Machine Learning student in the [School of Electrical Engineering and Computer Science](https://www.kth.se/en/eecs/skolan-for-elektroteknik-och-datavetenskap-1.760855) at the [KTH Royal Institute of Technology](https://www.kth.se/). I am currently working on my masters thesis on music synchronization and score-following advised by [Bob Sturm](https://www.kth.se/profile/bobs) from the [Department of Speech, Music Hearing](https://www.kth.se/sv/tmh) and examined by [Hedvig Kjellström](https://www.kth.se/profile/hedvig) from the [Department of Robotics, Perception and Learning](https://www.kth.se/rpl). During the summer of 2026 I was a summer student worker supervised by [Johan Boye](https://www.csc.kth.se/~jboye/) from the [Department of Speech, Music Hearing](https://www.kth.se/sv/tmh) and [Matias Nyberg](https://www.kth.se/profile/matny) from the [Department of Mechatronics](https://www.kth.se/mmk/mechatronics/unit-of-mechatronics-1.974617) on the ASAP(AI Agent for Stochastic Adaptive Planning) Project. My current research interests include music synchronization, music processing, music information retrieval, creativity, human-ai interaction, computational musicology, computer systems(machine learning).
+
+I did my undergraduate degree at the University of Utah, where I majored in computer science and studied piano performance. As a member of the [Visualization Design Lab](https://vdl.sci.utah.edu/) I worked on tools for task driven analysis of multivariate networks. Additionally I participated in projects led by faculty from the [University of Utah Scientific Computing and Imaging Institute](https://sci.utah.edu/) related to public transportation and mental health.
+
+Inspired by all the wonderful teachers and people I've met, I maintain(when I have the time) [Technical Reference](https://mozartfish.github.io/technical-reference/) a list of resources on audio, machine learning, computer science, financial literacy and other topics of interest. When not at the computer you can find me at the piano, outdoors, board game nights, and organizing events with friends.
 
 Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
 
