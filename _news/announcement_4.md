@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Started my MSc. Machine Learning Degree at the KTH Royal Institute of Technology! 
+Started my MSc. Machine Learning Degree at the KTH Royal Institute of Technology!

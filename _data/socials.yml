@@ -4,8 +4,13 @@
 # cv_pdf: /assets/pdf/example_pdf.pdf # path to your CV PDF file
 email: pranavr@kth.se # your email address
 scholar_userid: Xhcf3qQAAAAJ # your Google Scholar ID
-github_username: mozartfish 
+github_username: mozartfish
 linkedin_username: pranavrajan
+bluesky_url: https://bsky.app # TODO: replace with your profile URL, e.g. https://bsky.app/profile/<handle>
+substack:
+  logo: fa-solid fa-book
+  title: Blog
+  url: https://substack.com # TODO: replace with your Substack URL
 # inspirehep_id: 1010907 # Inspire HEP author ID
 # rss_icon: true # comment this line to hide the RSS icon
 
