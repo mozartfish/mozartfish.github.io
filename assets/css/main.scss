@@ -1,0 +1,48 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+# KEEP THIS FILE: it holds this site's custom colors (see the bottom). Without it,
+# Jekyll silently falls back to the al_folio_core default purple/blue theme.
+---
+
+@charset "utf-8";
+
+/* Built-in Sass modules you’ll likely use across partials */
+@use "sass:math";
+@use "sass:string";
+
+/* Configure your design tokens BEFORE loading any of your partials.
+   Make sure `_sass/_variables.scss` declares `$max-content-width: 72rem !default;` */
+@use "variables" with (
+  $max-content-width: {{site.max_width | default: "930px"}}
+);
+
+/* Your project partials — convert these files to `@use "variables";`
+   (or `@use "variables" as *;`) inside each file and qualify variables if needed. */
+@use "themes";
+@use "layout";
+
+// Core styles organized by usage
+@use "typography";
+@use "navbar";
+@use "footer";
+@use "blog";
+@use "publications";
+@use "components";
+@use "utilities";
+
+// Other specialized styles
+@use "tabs";
+@use "teachings";
+@use "typograms";
+
+/* Site-specific colors. The rest of this file is copied from al_folio_core 1.0.15. */
+:root {
+  --global-theme-color: #ba160c;
+  --global-hover-color: #ba160c;
+  --global-code-bg-color: rgba(186, 22, 12, 0.05);
+}
+
+html[data-theme="dark"] {
+  --global-theme-color: #ba160c;
+  --global-hover-color: #ba160c;
+}
