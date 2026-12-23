@@ -26,9 +26,3 @@ I did my undergraduate degree at the University of Utah, where I majored in comp
 Inspired by all the wonderful teachers and people I've met, I maintain(when I have the time) [Technical Reference](https://mozartfish.github.io/technical-reference/) a list of resources on audio, machine learning, computer science, financial literacy and other topics of interest. When not at the computer you can find me at the piano, outdoors, board game nights, and organizing events with friends.
 
 If you are an alumnus of the University of Utah and have the means to make a donation I would highly recommend making a contribution to the [Steven G. Parker Memorial Scholarship Fund](https://giving.utah.edu/funds/steven-g-parker-memorial-scholarship-in-computing/). Information about Dr. Parker's impact at the University of Utah College of Engineering and School of Computing can be found [here.](https://youtu.be/3c89UXBIlY4?si=_mZssnI40kQphhg9)
-
-<!-- Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
-
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
-
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them. -->
