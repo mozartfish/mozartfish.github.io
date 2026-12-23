@@ -1,9 +1,9 @@
 ---
 layout: page
-title: PyTracer
-description: A python ray tracer program that generates a bear looking image featuring different material effects. With Carlos Martinez.
-img: assets/img/visual-computing/rayTracerBear.png
-redirect: https://github.com/mozartfish/pytracer
+title: Learning Management System
+description: A LMS system clone inspired by the Instructure Canvas LMS systems used at the University of Utah. With Andrew Dron. 
+img:
+redirect: https://github.com/mozartfish/LMS 
 importance: 15
-category: Visual Computing
+category: Systems
 ---

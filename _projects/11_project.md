@@ -1,9 +1,9 @@
 ---
 layout: page
-title: Electric Bus Transit
-description: An interactive web tool built to help transit scientists study the environmental and transit impact of electric buses. With Jiuying Han.
-img: assets/img/visual-computing/electricBus.png
-redirect: https://www.youtube.com/watch?v=42ettewOLjA
+title: xv6-6460 
+description: A modified version of the xv6 operating system featuring crc32, a lottery scheduler, freemem(), exit() and custom syscalls.
+img: assets/img/systems/xv6.png
+redirect: https://github.com/mozartfish/xv6-6460
 importance: 11
-category: Visual Computing
+category: Systems
 ---

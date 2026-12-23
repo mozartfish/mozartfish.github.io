@@ -1,9 +1,9 @@
 ---
 layout: page
-title: Learning Management System
-description: A LMS system clone inspired by the Instructure Canvas LMS systems used at the University of Utah. With Andrew Dron. 
+title: Random Text Generator
+description: A Java program that generates random passages from books and other text documents.
 img:
-redirect: https://github.com/mozartfish/LMS 
+redirect: https://github.com/mozartfish/cs1410/tree/master/PS5_RandomTextGenerator_RAJAN_PRANAV
 importance: 22
-category: Systems
+category: Software Engineering
 ---

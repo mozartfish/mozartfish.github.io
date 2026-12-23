@@ -1,9 +1,9 @@
 ---
 layout: page
-title: Curly Language
-description: Interpreters, types, functional programming features in a language written using PLAIT (a modified version of Racket).
-img: 
-redirect: https://github.com/mozartfish/cs3520 
+title: Morton Feldman Piece for Four Pianos (1957) Score Follower
+description: Video demonstration of my KTH Master's Thesis Project to develop a score following video for an interpretation of Morton Feldman's Piece for Four Pianos (1957)
+img: assets/img/audio/feldman-score-following-video-example.png
+redirect: https://youtu.be/eZclkEBKqBM 
 importance: 27
-category: Systems
+category: Audio 
 ---

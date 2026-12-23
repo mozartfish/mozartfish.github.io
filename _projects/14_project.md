@@ -1,9 +1,9 @@
 ---
 layout: page
-title: Wasatch Climbing
-description: An interactive visual story and tool for understanding climbing policy in the Wasatch Front. With Torin McDonald, Tianlong Zhang. 
-img: assets/img/visual-computing/wasatchClimb.png
-redirect: https://tdmcdonald.github.io/dataviscourse-pr-climbersurveyvis/
+title: Curly Language
+description: Interpreters, types, functional programming features in a language written using PLAIT (a modified version of Racket).
+img: 
+redirect: https://github.com/mozartfish/cs3520 
 importance: 14
-category: Visual Computing
+category: Systems
 ---

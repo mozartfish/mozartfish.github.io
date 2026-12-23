@@ -1,9 +1,9 @@
 ---
 layout: page
-title: FFMPEG + .Cool
-description: A modification of the FFMPEG Software to create a custom file format (.Cool) using C99. Created a mp4 stop motion video of .Cool images. 
-img:
-redirect: https://github.com/mozartfish/FFmpeg
+title: PyTracer
+description: A python ray tracer program that generates a bear looking image featuring different material effects. With Carlos Martinez.
+img: assets/img/visual-computing/rayTracerBear.png
+redirect: https://github.com/mozartfish/pytracer
 importance: 19
-category: Software Engineering
+category: Visual Computing
 ---

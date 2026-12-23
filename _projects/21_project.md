@@ -1,9 +1,9 @@
 ---
 layout: page
-title: Multi-Client Networked Spreadsheet 
-description: A multi-client network spreadsheet application featuring a C# frontend and C++ server backend. With Thomas Ady, Joanna Lowry, Aaron Carlisle, Bruce Ngyuen, Cole Jacobs.
+title: FFMPEG + .Cool
+description: A modification of the FFMPEG Software to create a custom file format (.Cool) using C99. Created a mp4 stop motion video of .Cool images. 
 img:
-redirect: https://github.com/mozartfish/CS3505_Spreadsheet 
+redirect: https://github.com/mozartfish/FFmpeg
 importance: 21
 category: Software Engineering
 ---

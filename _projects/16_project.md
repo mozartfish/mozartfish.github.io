@@ -1,9 +1,10 @@
 ---
 layout: page
-title: Motion Blur and Raytracing Projects 
-description: A coffeescript ray tracer program that generates an image of a sphere moving in motion above an endless background plane featuring anti-aliasing. With Tim Kay.
-img: assets/img/visual-computing/motionBlur.jpg
-redirect: https://github.com/mozartfish/computer-graphics-anti-aliasing-experiments 
+title: EU Climate Insights Dashboard
+description: EU Sustainability Goals and Policy Dashboard. With Matein Cananau, Safi Benyahia, Fanny Westin, Antonia Sunna 
+img: assets/img/visual-computing/eu-climate-insights.png
+redirect: https://matdrox.github.io/eu-vis-app/ 
 importance: 16
 category: Visual Computing
 ---
+ 

@@ -1,9 +1,9 @@
 ---
 layout: page
-title: xv6-6460 
-description: A modified version of the xv6 operating system featuring crc32, a lottery scheduler, freemem(), exit() and custom syscalls.
-img: assets/img/systems/xv6.png
-redirect: https://github.com/mozartfish/xv6-6460
+title: Multi-Client Networked Spreadsheet 
+description: A multi-client network spreadsheet application featuring a C# frontend and C++ server backend. With Thomas Ady, Joanna Lowry, Aaron Carlisle, Bruce Ngyuen, Cole Jacobs.
+img:
+redirect: https://github.com/mozartfish/CS3505_Spreadsheet 
 importance: 26
-category: Systems
+category: Software Engineering
 ---

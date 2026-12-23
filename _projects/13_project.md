@@ -1,9 +1,9 @@
 ---
 layout: page
-title: MultiAggr
-description: A visual interface and algorithm for aggregating multivariate network data. With Derya Akbaba, Jack Wilburn, Roni Choudhury, Alexander Lex. 
-img: assets/img/visual-computing/multinet.png
-redirect: https://www.youtube.com/watch?v=zRwc6U1pNA4 
+title: MapReduce
+description: An implementation of MapReduce using Golang.
+img: assets/img/systems/mapReduce.png
+redirect: https://github.com/mozartfish/cs6450/tree/main/src/mr 
 importance: 13
-category: Visual Computing
+category: Systems
 ---
