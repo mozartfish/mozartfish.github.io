@@ -11,7 +11,7 @@ last_name: Rajan
 description: Personal website of Pranav Rajan, MSc Machine Learning student at KTH Royal Institute of Technology.
 keywords: Pranav Rajan, KTH, machine learning, music information retrieval, music synchronization, audio computing
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
-icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
+icon: favicon.png # image name in /assets/img/ used as the favicon (alternatively, provide an emoji)
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
 
 url: https://mozartfish.github.io # the base hostname & protocol for your site
